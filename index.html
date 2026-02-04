@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Diario Escolar - Notas de Inglés</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper-bg: #ffffff;
+            --line-color: #e5e7eb;
+            --folder-tab: #4f46e5;
+        }
+        
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #e2e8f0;
+            background-image: 
+                linear-gradient(90deg, #cbd5e1 1px, transparent 1px),
+                linear-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .notebook-page {
+            background-color: var(--paper-bg);
+            background-image: linear-gradient(var(--line-color) 1px, transparent 1px);
+            background-size: 100% 1.6rem;
+            line-height: 1.6rem;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+            border: 1px solid #d1d5db;
+        }
+
+        .handwritten {
+            font-family: 'Gochi Hand', cursive;
+        }
+
+        /* Estilo de la cinta adhesiva */
+        .washi-tape {
+            background-color: rgba(251, 191, 36, 0.6);
+            transform: rotate(-2deg);
+            padding: 4px 20px;
+            box-shadow: 1px 1px 3px rgba(0,0,0,0.05);
+            display: inline-block;
+        }
+
+        /* Corrección de la etiqueta para que no tape el título */
+        .subject-tag-v2 {
+            display: inline-block;
+            background: var(--folder-tab);
+            color: white;
+            padding: 4px 16px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+            box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .section-container {
+            position: relative;
+            padding-top: 1rem;
+        }
+
+        .paper-clip {
+            position: absolute;
+            top: -10px;
+            right: 50px;
+            width: 25px;
+            height: 50px;
+            border: 3px solid #94a3b8;
+            border-radius: 12px;
+            z-index: 20;
+        }
+    </style>
+</head>
+<body class="py-12 px-4">
+
+    <!-- Contenedor del Cuaderno -->
+    <main class="max-w-4xl mx-auto notebook-page rounded-md min-h-screen relative overflow-hidden">
+        
+        <!-- Clip decorativo -->
+        <div class="paper-clip"></div>
+
+        <!-- Encabezado Escolar -->
+        <header class="p-10 border-b-4 border-double border-indigo-100 bg-indigo-50/20">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <div class="washi-tape mb-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-amber-900">Ciclo Escolar 2026</span>
+                    </div>
+                    <h1 class="text-4xl font-bold text-indigo-900">English Study Guide</h1>
+                    <p class="handwritten text-2xl text-indigo-600 mt-2">Guía de conceptos básicos</p>
+                </div>
+                <div class="bg-white/80 backdrop-blur p-4 border-2 border-indigo-100 rounded-xl shadow-sm text-sm text-gray-600">
+                    <p><strong>Fecha:</strong> 3 de Febrero, 2026</p>
+                    <p><strong>Materia:</strong> Inglés I</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenido Educativo -->
+        <div class="p-10 space-y-16">
+            
+            <!-- Vocabulario: School Objects -->
+            <section class="section-container">
+                <div class="subject-tag-v2">Vocabulary</div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-indigo-50 pb-2">School Objects <span class="text-gray-400 font-normal text-xl">(Objetos de la escuela)</span></h2>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="group text-center p-6 bg-white rounded-2xl border-2 border-gray-100 shadow-sm hover:border-indigo-300 hover:shadow-md transition-all">
+                        <span class="text-4xl block mb-3 group-hover:scale-110 transition-transform">🎒</span>
+                        <p class="font-bold text-gray-800">Backpack</p>
+                        <p class="handwritten text-xl text-indigo-500">Mochila</p>
+                    </div>
+                    <div class="group text-center p-6 bg-white rounded-2xl border-2 border-gray-100 shadow-sm hover:border-indigo-300 hover:shadow-md transition-all">
+                        <span class="text-4xl block mb-3 group-hover:scale-110 transition-transform">✏️</span>
+                        <p class="font-bold text-gray-800">Pencil</p>
+                        <p class="handwritten text-xl text-indigo-500">Lápiz</p>
+                    </div>
+                    <div class="group text-center p-6 bg-white rounded-2xl border-2 border-gray-100 shadow-sm hover:border-indigo-300 hover:shadow-md transition-all">
+                        <span class="text-4xl block mb-3 group-hover:scale-110 transition-transform">📓</span>
+                        <p class="font-bold text-gray-800">Notebook</p>
+                        <p class="handwritten text-xl text-indigo-500">Cuaderno</p>
+                    </div>
+                    <div class="group text-center p-6 bg-white rounded-2xl border-2 border-gray-100 shadow-sm hover:border-indigo-300 hover:shadow-md transition-all">
+                        <span class="text-4xl block mb-3 group-hover:scale-110 transition-transform">📏</span>
+                        <p class="font-bold text-gray-800">Ruler</p>
+                        <p class="handwritten text-xl text-indigo-500">Regla</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gramática: Pronouns -->
+            <section class="section-container">
+                <div class="subject-tag-v2" style="background: #10b981;">Grammar</div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-emerald-50 pb-2">Personal Pronouns <span class="text-gray-400 font-normal text-xl">(Pronombres)</span></h2>
+                
+                <div class="bg-emerald-50/50 p-8 rounded-2xl border-2 border-emerald-100 shadow-inner">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="border-b-2 border-emerald-200">
+                                <th class="py-3 font-bold text-emerald-800 uppercase text-sm tracking-wider">English</th>
+                                <th class="py-3 font-bold text-emerald-800 uppercase text-sm tracking-wider">Español</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-700">
+                            <tr class="border-b border-emerald-100/50">
+                                <td class="py-3 font-medium">I</td>
+                                <td class="handwritten text-2xl text-emerald-600">Yo</td>
+                            </tr>
+                            <tr class="border-b border-emerald-100/50">
+                                <td class="py-3 font-medium">You</td>
+                                <td class="handwritten text-2xl text-emerald-600">Tú / Usted</td>
+                            </tr>
+                            <tr class="border-b border-emerald-100/50">
+                                <td class="py-3 font-medium">He / She</td>
+                                <td class="handwritten text-2xl text-emerald-600">Él / Ella</td>
+                            </tr>
+                            <tr class="border-b border-emerald-100/50">
+                                <td class="py-3 font-medium">We</td>
+                                <td class="handwritten text-2xl text-emerald-600">Nosotros</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 font-medium">They</td>
+                                <td class="handwritten text-2xl text-emerald-600">Ellos</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Sección de Tareas / Homework -->
+            <section class="bg-amber-50 p-8 rounded-3xl border-2 border-amber-200 shadow-sm relative">
+                <div class="absolute -top-4 left-6 bg-amber-400 text-amber-900 px-4 py-1 rounded-full font-bold text-sm shadow-sm">
+                    MUST DO!
+                </div>
+                <h3 class="text-2xl font-bold text-amber-800 mb-6 flex items-center gap-3">
+                    <span>📌</span> Homework Checklist
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-4 bg-white/50 p-3 rounded-xl border border-amber-100">
+                        <input type="checkbox" class="w-6 h-6 accent-amber-500 cursor-pointer">
+                        <span class="text-gray-700 font-medium">Memorize the verbs list.</span>
+                    </li>
+                    <li class="flex items-center gap-4 bg-white/50 p-3 rounded-xl border border-amber-100">
+                        <input type="checkbox" class="w-6 h-6 accent-amber-500 cursor-pointer">
+                        <span class="text-gray-700 font-medium">Write 5 sentences using "Personal Pronouns".</span>
+                    </li>
+                    <li class="flex items-center gap-4 bg-white/50 p-3 rounded-xl border border-amber-100">
+                        <input type="checkbox" checked class="w-6 h-6 accent-amber-500 cursor-pointer">
+                        <span class="text-gray-700 font-medium line-through opacity-50">Bring the dictionary to class.</span>
+                    </li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- Pie de página informativo -->
+        <footer class="p-12 mt-10 bg-slate-50 border-t-2 border-slate-100 text-center relative">
+            <div class="flex justify-center gap-6 mb-8">
+                <span class="text-3xl grayscale hover:grayscale-0 transition-all cursor-default">📚</span>
+                <span class="text-3xl grayscale hover:grayscale-0 transition-all cursor-default">🎓</span>
+                <span class="text-3xl grayscale hover:grayscale-0 transition-all cursor-default">🎨</span>
+            </div>
+            <p class="text-indigo-600 font-bold text-2xl mb-2">Realizado por: Alison Jocelyn Aguirre Guerra</p>
+            <p class="text-gray-400 text-sm italic max-w-md mx-auto">"Education is the most powerful weapon which you can use to change the world."</p>
+        </footer>
+    </main>
+
+    <!-- Botón de acción -->
+    <div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+        <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-10 rounded-full shadow-2xl flex items-center gap-3 transition-all hover:scale-105 active:scale-95">
+            <span class="text-xl">💾</span> Guardar Notas como PDF
+        </button>
+    </div>
+
+</body>
+</html>
